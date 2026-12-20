@@ -1,5 +1,5 @@
 import HeroShapeSplit from "@/components/sections/hero/HeroShapeSplit";
-import MirrorStage from "@/components/showcase/MirrorStage";
+import PortalStage from "@/components/showcase/PortalStage";
 import ShapeMaskZoom from "@/components/animation/ShapeMaskZoom";
 import GalleryWordPanels from "@/components/sections/gallery/GalleryWordPanels";
 import PricingScopeColumns from "@/components/sections/pricing/PricingScopeColumns";
@@ -54,22 +54,13 @@ export default function HomePage() {
           introDelay={1.7}
         />
 
-        <MirrorStage
-          modelSrc="https://storage.googleapis.com/webild/default/models/rev-camera/model.2ff7b8bc68ec.glb"
-          tag="00 / 3D SPATIAL PRODUCT"
+        <PortalStage
+          tag="AKSHAY JAIN · BRAND & EXPERIENTIAL MARKETER · INDORE"
           title="IMMERSIVE STAGE"
           subtitle="Spatial experiences and virtual expo builds turned into reality"
+          proofLine="₹50 lakh+ annual recurring billing · 10+ clients · 3-year Kirloskar national contract"
           glow="#F4A63A"
-        >
-          <div className="flex gap-4">
-            <a href="#gallery" className="btn-primary">
-              <span className="btn-label">Explore Stalls</span>
-            </a>
-            <a href="#contact" className="btn-secondary">
-              <span className="btn-label">Get in touch</span>
-            </a>
-          </div>
-        </MirrorStage>
+        />
 
         <ShapeMaskZoom
           shape="star4"
