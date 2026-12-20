@@ -28,7 +28,7 @@ const ContactUnderlineForm = ({
     { name: "name", label: "Your name", placeholder: "Your full name", required: true },
     { name: "email", label: "Your email", type: "email", placeholder: "you@company.com", required: true },
     { name: "company", label: "Company or website", placeholder: "Optional" },
-    { name: "message", label: "Message", type: "textarea", placeholder: "What are you building, and what should change?", required: true },
+    { name: "message", label: "Project details", type: "textarea", placeholder: "What are you building, and what should change?", required: true },
   ],
   servicesLabel = "Service",
   services = ["Brand identity", "Website", "Product design", "Motion", "Other"],
@@ -74,7 +74,7 @@ const ContactUnderlineForm = ({
             initial={live ? "hidden" : false}
             whileInView="shown"
             viewport={{ once: true }}
-            className="flex flex-col gap-[clamp(1.5rem,2.4vw,2rem)] lg:col-span-12"
+            className="flex flex-col gap-[clamp(1.5rem,2.4vw,2rem)] lg:col-span-8"
           >
             {form.honeypot}
             {fields.map((field, i) => (

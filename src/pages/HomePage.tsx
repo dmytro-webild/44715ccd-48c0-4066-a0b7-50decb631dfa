@@ -1,5 +1,5 @@
 import HeroShapeSplit from "@/components/sections/hero/HeroShapeSplit";
-import PortalStage from "@/components/showcase/PortalStage";
+import MirrorStage from "@/components/showcase/MirrorStage";
 import ShapeMaskZoom from "@/components/animation/ShapeMaskZoom";
 import GalleryWordPanels from "@/components/sections/gallery/GalleryWordPanels";
 import PricingScopeColumns from "@/components/sections/pricing/PricingScopeColumns";
@@ -54,17 +54,27 @@ export default function HomePage() {
           introDelay={1.7}
         />
 
-        <PortalStage
-          tag="AKSHAY JAIN · BRAND & EXPERIENTIAL MARKETER · INDORE"
+        <MirrorStage
+          modelSrc="https://storage.googleapis.com/webild/default/models/rev-camera/model.2ff7b8bc68ec.glb"
+          tag="00 / 3D SPATIAL PRODUCT"
           title="IMMERSIVE STAGE"
           subtitle="Spatial experiences and virtual expo builds turned into reality"
-          proofLine="₹50 lakh+ annual recurring billing · 10+ clients · 3-year Kirloskar national contract"
-        />
+          glow="#F4A63A"
+        >
+          <div className="flex gap-4">
+            <a href="#gallery" className="btn-primary">
+              <span className="btn-label">Explore Stalls</span>
+            </a>
+            <a href="#contact" className="btn-secondary">
+              <span className="btn-label">Get in touch</span>
+            </a>
+          </div>
+        </MirrorStage>
 
         <ShapeMaskZoom
           shape="star4"
           variant="short"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797755373953-28w938fq.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100668-bdu1odyv.jpg?_wi=1"
           imageAlt="Dainik Bhaskar Mega Property Expo Virtual Tour"
           marqueeText="BIG IDEAS, BUILT TO BE WALKED INTO"
         />
@@ -314,14 +324,20 @@ export default function HomePage() {
               name: "email",
               label: "Email address",
               type: "email",
-              placeholder: "Enter your email address",
+              placeholder: "hello@example.com",
               required: true
             },
             {
+              name: "phone",
+              label: "Phone number",
+              type: "tel",
+              placeholder: "+91 62321 11243"
+            },
+            {
               name: "message",
-              label: "Message",
+              label: "Project details",
               type: "textarea",
-              placeholder: "Enter your message",
+              placeholder: "Tell me about the experience you want to build",
               required: true
             }
           ]}
@@ -335,9 +351,9 @@ export default function HomePage() {
           button={{
             text: "Send message"
           }}
-          successText="Message sent. Thank you!"
+          successText="Message sent. I will get back to you shortly."
           sendingText="Sending message..."
-          errorText="Something went wrong. Please try again."
+          errorText="Something went wrong. Please email directly."
         />
       </div>
     </>
