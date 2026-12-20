@@ -80,29 +80,29 @@ export default function HomePage() {
               title: "Halden",
               category: "Brand & Digital",
               description: "Identity system and product design for a minimalist hardware startup.",
-              imageSrc: "https://images.pexels.com/photos/31783554/pexels-photo-31783554.jpeg?auto=compress&cs=tinysrgb&w=1200",
-              imageAlt: "Halden product design"
+              imageSrc: "https://img.b2bpic.net/free-photo/wireless-earbuds-with-neon-cyberpunk-style-lighting_23-2151074305.jpg",
+              imageAlt: "Wireless earbuds with neon cyberpunk style lighting"
             },
             {
               title: "Fjord",
               category: "Field Guide & Web",
               description: "Digital platform and route guide for Scandinavian expedition tours.",
-              imageSrc: "https://images.pexels.com/photos/8112139/pexels-photo-8112139.jpeg?auto=compress&cs=tinysrgb&w=1200",
-              imageAlt: "Fjord expedition platform"
+              imageSrc: "https://img.b2bpic.net/free-photo/sitka-alaska-usa-august-3-2024-channel-marker-breakwater-with-mountains_58702-17931.jpg",
+              imageAlt: "Sitka Alaska USA August 3 2024 Channel Marker on Breakwater with Mountains"
             },
             {
               title: "Marlo",
               category: "Visual Identity",
               description: "Brand identity, packaging and digital presence for specialty coffee roasters.",
-              imageSrc: "https://images.pexels.com/photos/8327756/pexels-photo-8327756.jpeg?auto=compress&cs=tinysrgb&w=800",
-              imageAlt: "Marlo Coffee visual identity"
+              imageSrc: "https://img.b2bpic.net/free-photo/packaging-concept-with-notepad_23-2147788402.jpg",
+              imageAlt: "Packaging concept with notepad"
             },
             {
               title: "Vinter",
               category: "Architecture Portfolio",
               description: "Web design and portfolio system for modern architectural practice.",
-              imageSrc: "https://images.pexels.com/photos/14055666/pexels-photo-14055666.jpeg?auto=compress&cs=tinysrgb&w=800",
-              imageAlt: "Vinter Architects portfolio"
+              imageSrc: "https://img.b2bpic.net/free-photo/overhead-shot-spiral-staircase_181624-4667.jpg",
+              imageAlt: "Overhead shot of the spiral staircase"
             }
           ]}
         />
