@@ -80,21 +80,21 @@ export default function HomePage() {
               title: "Halden",
               category: "Brand & Digital",
               description: "Identity system and product design for a minimalist hardware startup.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797758546735-wbuagp24.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/wireless-earbuds-with-neon-cyberpunk-style-lighting_23-2151074305.jpg",
               imageAlt: "Wireless earbuds with neon cyberpunk style lighting"
             },
             {
               title: "Fjord",
               category: "Field Guide & Web",
               description: "Digital platform and route guide for Scandinavian expedition tours.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797758566958-dnr2jug1.png",
+              imageSrc: "https://img.b2bpic.net/free-photo/sitka-alaska-usa-august-3-2024-channel-marker-breakwater-with-mountains_58702-17931.jpg",
               imageAlt: "Sitka Alaska USA August 3 2024 Channel Marker on Breakwater with Mountains"
             },
             {
               title: "Marlo",
               category: "Visual Identity",
               description: "Brand identity, packaging and digital presence for specialty coffee roasters.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797758682887-z4du6feu.png",
+              imageSrc: "https://img.b2bpic.net/free-photo/packaging-concept-with-notepad_23-2147788402.jpg",
               imageAlt: "Packaging concept with notepad"
             },
             {
