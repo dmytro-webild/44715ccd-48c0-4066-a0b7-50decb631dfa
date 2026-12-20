@@ -313,7 +313,7 @@ export default function HomePage() {
             },
             {
               name: "email",
-              label: "Email address *jain112akshay@gmail.com",
+              label: "Email address",
               type: "email",
               placeholder: "hello@example.com",
               required: true
