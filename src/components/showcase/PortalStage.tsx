@@ -246,7 +246,7 @@ function createPortalArch(glowColor = "#F4A63A") {
 }
 
 export default function PortalStage({
-  tag = "AKSHAY JAIN · BRAND & EXPERIENTIAL MARKETER · INDORE",
+  tag = "BRAND & EXPERIENTIAL MARKETER · INDORE",
   title = "IMMERSIVE STAGE",
   subtitle = "Spatial experiences and virtual expo builds turned into reality",
   proofLine = "₹50 lakh+ annual recurring billing · 10+ clients · 3-year Kirloskar national contract",

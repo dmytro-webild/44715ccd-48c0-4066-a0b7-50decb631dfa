@@ -34,12 +34,12 @@ export default function HomePage() {
       />
 
       <LoaderWordmarkHandoff
-        brand="Akshay Jain"
+        brand="Brand & Experiential Marketer"
       />
 
       <div id="hero" data-webild-section="HeroShapeSplit" data-webild-section-id="HeroShapeSplit-1" data-section="hero" className="relative z-[45]">
         <HeroShapeSplit
-          tag="Akshay Jain"
+          tag="Brand & Experiential Marketer"
           title="Big ideas, built to be walked into."
           description="Brand and experiential marketer based in Indore, India. Immersive big ideas for modern brands."
           primaryButton={{
@@ -55,7 +55,7 @@ export default function HomePage() {
         />
 
         <PortalStage
-          tag="AKSHAY JAIN · BRAND & EXPERIENTIAL MARKETER · INDORE"
+          tag="BRAND & EXPERIENTIAL MARKETER · INDORE"
           title="IMMERSIVE STAGE"
           subtitle="Spatial experiences and virtual expo builds turned into reality"
           proofLine="₹50 lakh+ annual recurring billing · 10+ clients · 3-year Kirloskar national contract"
@@ -222,7 +222,7 @@ export default function HomePage() {
           title="Trusted by brand leaders."
           items={[
             {
-              quote: "Akshay turned our virtual expo vision into an interactive stall experience that engaged thousands of visitors seamlessly.",
+              quote: "They turned our virtual expo vision into an interactive stall experience that engaged thousands of visitors seamlessly.",
               name: "Olivia Graham",
               role: "Marketing Director",
               imageSrc: "https://img.b2bpic.net/free-photo/businesswoman-working-laptop-sitting-office-suit-waiting-client-preparing-documentation_1258-194491.jpg",
@@ -312,13 +312,6 @@ export default function HomePage() {
               required: true
             },
             {
-              name: "email",
-              label: "Email address",
-              type: "email",
-              placeholder: "hello@example.com",
-              required: true
-            },
-            {
               name: "phone",
               label: "Phone number",
               type: "tel",
@@ -344,7 +337,7 @@ export default function HomePage() {
           }}
           successText="Message sent. I will get back to you shortly."
           sendingText="Sending message..."
-          errorText="Something went wrong. Please email directly."
+          errorText="Something went wrong. Please try again."
         />
       </div>
     </>
