@@ -1,4 +1,6 @@
 import HeroShapeSplit from "@/components/sections/hero/HeroShapeSplit";
+import MirrorStage from "@/components/showcase/MirrorStage";
+import ShapeMaskZoom from "@/components/animation/ShapeMaskZoom";
 import GalleryWordPanels from "@/components/sections/gallery/GalleryWordPanels";
 import PricingScopeColumns from "@/components/sections/pricing/PricingScopeColumns";
 import TestimonialPortraitQuote from "@/components/sections/testimonial/TestimonialPortraitQuote";
@@ -50,6 +52,31 @@ export default function HomePage() {
           }}
           scrollLabel="Scroll to explore"
           introDelay={1.7}
+        />
+
+        <MirrorStage
+          modelSrc="https://storage.googleapis.com/webild/default/models/rev-camera/model.2ff7b8bc68ec.glb"
+          tag="00 / 3D SPATIAL PRODUCT"
+          title="IMMERSIVE STAGE"
+          subtitle="Spatial experiences and virtual expo builds turned into reality"
+          glow="#F4A63A"
+        >
+          <div className="flex gap-4">
+            <a href="#gallery" className="btn-primary">
+              <span className="btn-label">Explore Stalls</span>
+            </a>
+            <a href="#contact" className="btn-secondary">
+              <span className="btn-label">Get in touch</span>
+            </a>
+          </div>
+        </MirrorStage>
+
+        <ShapeMaskZoom
+          shape="star4"
+          variant="short"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100668-bdu1odyv.jpg"
+          imageAlt="Dainik Bhaskar Mega Property Expo Virtual Tour"
+          marqueeText="BIG IDEAS, BUILT TO BE WALKED INTO"
         />
       </div>
 
