@@ -65,7 +65,7 @@ export default function HomePage() {
         <ShapeMaskZoom
           shape="star4"
           variant="short"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100668-bdu1odyv.jpg?_wi=1"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797755373953-28w938fq.jpg"
           imageAlt="Dainik Bhaskar Mega Property Expo Virtual Tour"
           marqueeText="BIG IDEAS, BUILT TO BE WALKED INTO"
         />
