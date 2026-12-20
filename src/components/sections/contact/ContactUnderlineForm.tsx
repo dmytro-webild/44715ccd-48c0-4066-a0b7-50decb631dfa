@@ -28,7 +28,7 @@ const ContactUnderlineForm = ({
     { name: "name", label: "Your name", placeholder: "Your full name", required: true },
     { name: "email", label: "Your email", type: "email", placeholder: "you@company.com", required: true },
     { name: "company", label: "Company or website", placeholder: "Optional" },
-    { name: "message", label: "Project details *Great marketing starts with a sharp question, not a big budget. Share your goal, your audience and your deadline, and I'll come back with a clear direction: positioning, the idea, the format and how we'd execute it.", type: "textarea", placeholder: "What are you building, and what should change?", required: true },
+    { name: "message", label: "Project details", type: "textarea", placeholder: "What are you building, and what should change?", required: true },
   ],
   servicesLabel = "Service",
   services = ["Brand identity", "Website", "Product design", "Motion", "Other"],
@@ -80,7 +80,7 @@ const ContactUnderlineForm = ({
             {fields.map((field, i) => (
               <motion.label key={field.name} variants={rise(i)} className="group flex flex-col gap-[0.75rem]">
                 <p className="font-mono text-[length:var(--text-label)] uppercase leading-[1.2] tracking-[var(--label-tracking)]">
-                  {field.required && !field.label.includes("*") ? `${field.label} *` : field.label}
+                  {field.required ? `${field.label} *` : field.label}
                 </p>
                 {field.type === "textarea" ? (
                   <textarea
