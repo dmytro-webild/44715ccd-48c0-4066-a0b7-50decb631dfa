@@ -324,20 +324,14 @@ export default function HomePage() {
               name: "email",
               label: "Email address",
               type: "email",
-              placeholder: "hello@example.com",
+              placeholder: "Enter your email address",
               required: true
             },
             {
-              name: "phone",
-              label: "Phone number",
-              type: "tel",
-              placeholder: "+91 62321 11243"
-            },
-            {
               name: "message",
-              label: "Project details",
+              label: "Message",
               type: "textarea",
-              placeholder: "Tell me about the experience you want to build",
+              placeholder: "Enter your message",
               required: true
             }
           ]}
@@ -351,9 +345,9 @@ export default function HomePage() {
           button={{
             text: "Send message"
           }}
-          successText="Message sent. I will get back to you shortly."
+          successText="Message sent. Thank you!"
           sendingText="Sending message..."
-          errorText="Something went wrong. Please email directly."
+          errorText="Something went wrong. Please try again."
         />
       </div>
     </>
