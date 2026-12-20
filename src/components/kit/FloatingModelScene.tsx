@@ -1,6 +1,6 @@
-/* eslint-disable react-hooks/immutability, react-refresh/only-export-components */
 "use client";
 
+/* eslint-disable react-hooks/immutability, react-refresh/only-export-components */
 import { Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Canvas, createPortal, useFrame, useThree } from "@react-three/fiber";
 import { Environment, Float, Lightformer, useGLTF } from "@react-three/drei";
