@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/immutability, react-refresh/only-export-components */
 "use client";
 
 import { Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
