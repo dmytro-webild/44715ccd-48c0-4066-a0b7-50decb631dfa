@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="filled" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarMenuPill
-          brand="Brand & Experiential Marketer"
+          brand="Akshay Jain"
           navItems={[
             {
               name: "Overview",
@@ -41,7 +41,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer" className="relative z-[45]">
         <FooterWordmarkLanding
-          brand="Brand & Experiential Marketer"
+          brand="Akshay Jain | Brand & Experiential Marketer"
           links={[
             {
               text: "How I work",
