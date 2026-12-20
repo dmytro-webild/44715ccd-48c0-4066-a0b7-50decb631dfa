@@ -80,7 +80,7 @@ export default function HomePage() {
               title: "Bhaskar",
               category: "Virtual Expo Tour",
               description: "Virtual expo tour with 360° walk, missed call text link, avatar, and AI assistant at every stall.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100668-bdu1odyv.jpg?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100889-u86api8p.jpg",
               imageAlt: "Bhaskar"
             },
             {
