@@ -73,50 +73,36 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryWordPanels" data-webild-section-id="GalleryWordPanels-1" data-section="gallery" className="relative z-[45]" data-scene>
         <GalleryWordPanels
-          label="Virtual Expo Stalls"
-          title="Immersive brand experiences built to scale"
+          label="04 / Selected work"
+          title="Ideas out in the world."
           items={[
             {
-              title: "Bhaskar",
-              category: "Virtual Expo Tour",
-              description: "Virtual expo tour with 360° walk, missed call text link, avatar, and AI assistant at every stall.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100889-u86api8p.jpg",
-              imageAlt: "Bhaskar"
+              title: "Halden",
+              category: "Brand & Digital",
+              description: "Identity system and product design for a minimalist hardware startup.",
+              imageSrc: "https://img.b2bpic.net/free-photo/wireless-earbuds-with-neon-cyberpunk-style-lighting_23-2151074305.jpg",
+              imageAlt: "Wireless earbuds with neon cyberpunk style lighting"
             },
             {
-              title: "Aditya",
-              category: "Metaverse Build",
-              description: "Metaverse plot walkthrough and 360° panoramas for Metro Greens real estate development.",
-              imageSrc: "https://img.b2bpic.net/free-photo/person-showcasing-their-home-via-smartphone_23-2151624951.jpg",
-              imageAlt: "Person showcasing their home via smartphone"
+              title: "Fjord",
+              category: "Field Guide & Web",
+              description: "Digital platform and route guide for Scandinavian expedition tours.",
+              imageSrc: "https://img.b2bpic.net/free-photo/sitka-alaska-usa-august-3-2024-channel-marker-breakwater-with-mountains_58702-17931.jpg",
+              imageAlt: "Sitka Alaska USA August 3 2024 Channel Marker on Breakwater with Mountains"
             },
             {
-              title: "Moira",
-              category: "3D AI Experience",
-              description: "3D and AI product-education experience for TMT steel, inaugurated by the company director.",
-              imageSrc: "https://img.b2bpic.net/free-photo/manager-photovoltaics-factory-sending-worker-repair-malfunctioning-systems_482257-120772.jpg",
-              imageAlt: "Manager in photovoltaics factory sending worker to repair malfunctioning systems"
+              title: "Marlo",
+              category: "Visual Identity",
+              description: "Brand identity, packaging and digital presence for specialty coffee roasters.",
+              imageSrc: "https://img.b2bpic.net/free-photo/packaging-concept-with-notepad_23-2147788402.jpg",
+              imageAlt: "Packaging concept with notepad"
             },
             {
-              title: "Rathi",
-              category: "Metaverse & Art",
-              description: "Metaverse build for Rathi Iron & Steel plus three large cotton bag installations at Phoenix Citadel.",
-              imageSrc: "https://img.b2bpic.net/free-photo/architecture-interior-office-building-lobby-hotel-lobby-modern_1417-1305.jpg",
-              imageAlt: "architecture interior office building lobby hotel lobby modern"
-            },
-            {
-              title: "V-Guard",
-              category: "Retail Displays",
-              description: "Retail fan displays for V-Guard and signage execution for Bank of India across four locations.",
-              imageSrc: "https://img.b2bpic.net/free-photo/seller-man-mobile-phone-professional-consultant-tech-store-shop-hold-new-smartphone-hand_627829-4967.jpg",
-              imageAlt: "Seller man mobile phone professional consultant in tech store or shop hold new smartphone at hand"
-            },
-            {
-              title: "Cavora",
-              category: "Canvas Bag Brand",
-              description: "Canvas bag brand co-founded with custom product range, Shopify store, eco packaging, and SEO.",
-              imageSrc: "https://img.b2bpic.net/free-photo/white-eco-friendly-bags-wooden-background_23-2148289761.jpg",
-              imageAlt: "White eco friendly bags on wooden background"
+              title: "Vinter",
+              category: "Architecture Portfolio",
+              description: "Web design and portfolio system for modern architectural practice.",
+              imageSrc: "https://img.b2bpic.net/free-photo/overhead-shot-spiral-staircase_181624-4667.jpg",
+              imageAlt: "Overhead shot of the spiral staircase"
             }
           ]}
         />
