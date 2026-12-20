@@ -326,7 +326,7 @@ export default function HomePage() {
             },
             {
               name: "message",
-              label: "Project details",
+              label: "Project details *Great marketing starts with a sharp question, not a big budget. Share your goal, your audience and your deadline, and I'll come back with a clear direction: positioning, the idea, the format and how we'd execute it.",
               type: "textarea",
               placeholder: "Tell me about the experience you want to build",
               required: true
