@@ -18,7 +18,7 @@ type FooterWordmarkLandingProps = {
 };
 
 export default function FooterWordmarkLanding({
-  brand = "Ostra",
+  brand = "Experiential",
   logoSrc,
   mark,
   links = [
@@ -26,7 +26,7 @@ export default function FooterWordmarkLanding({
     { text: "Terms of use", href: "#" },
   ],
   tagline = "Independent minds. Shared ambition.",
-  copyright = "© Ostra Studio 2026",
+  copyright = "© 2026. All rights reserved.",
   ariaLabel,
   className,
 }: FooterWordmarkLandingProps) {

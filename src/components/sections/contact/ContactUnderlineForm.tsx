@@ -23,19 +23,18 @@ type ContactUnderlineFormProps = {
 };
 
 const ContactUnderlineForm = ({
-  title = "Tell us what you're building.",
+  title = "Let's build something worth remembering.",
   fields = [
-    { name: "name", label: "Your name", placeholder: "Your full name", required: true },
-    { name: "email", label: "Your email", type: "email", placeholder: "you@company.com", required: true },
-    { name: "company", label: "Company or website", placeholder: "Optional" },
-    { name: "message", label: "Project details", type: "textarea", placeholder: "What are you building, and what should change?", required: true },
+    { name: "name", label: "Your name", placeholder: "Enter your name", required: true },
+    { name: "phone", label: "Phone number", type: "tel", placeholder: "+91 62321 11243" },
+    { name: "message", label: "Project details", type: "textarea", placeholder: "Tell me about the experience you want to build", required: true },
   ],
-  servicesLabel = "Service",
-  services = ["Brand identity", "Website", "Product design", "Motion", "Other"],
+  servicesLabel = "Project type",
+  services = ["Experiential", "Virtual Tours", "Brand Activation", "Retail Display"],
   button = { text: "Send message" },
-  successText = "Sent, thank you",
-  sendingText = "Sending...",
-  errorText = "Not sent, please try again",
+  successText = "Message sent. I will get back to you shortly.",
+  sendingText = "Sending message...",
+  errorText = "Something went wrong. Please try again.",
   ariaLabel,
   className,
 }: ContactUnderlineFormProps) => {
@@ -56,7 +55,7 @@ const ContactUnderlineForm = ({
           initial={live ? "hidden" : false}
           whileInView="shown"
           viewport={{ once: true, amount: 0.5 }}
-          className="flex max-w-[12em] flex-wrap gap-x-[0.25em] text-[length:var(--text-h1)]"
+          className="flex max-w-[16em] flex-wrap gap-x-[0.25em] text-[length:var(--text-h1)]"
         >
           {words.map((word, i) => (
             <div key={`${word}-${i}`} aria-hidden="true" className="overflow-hidden pb-[0.15em] -mb-[0.15em]">
@@ -67,14 +66,13 @@ const ContactUnderlineForm = ({
           ))}
         </motion.h2>
 
-        <div className="grid gap-[clamp(1.5rem,3vw,3rem)] lg:grid-cols-12 lg:gap-[var(--gap)]">
-
+        <div className="flex flex-col w-full max-w-4xl">
           <motion.form
             onSubmit={form.onSubmit}
             initial={live ? "hidden" : false}
             whileInView="shown"
             viewport={{ once: true }}
-            className="flex flex-col gap-[clamp(1.5rem,2.4vw,2rem)] lg:col-span-8"
+            className="flex flex-col gap-[clamp(1.5rem,2.4vw,2rem)] w-full"
           >
             {form.honeypot}
             {fields.map((field, i) => (

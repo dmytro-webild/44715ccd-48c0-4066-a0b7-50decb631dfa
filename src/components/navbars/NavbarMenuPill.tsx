@@ -19,7 +19,7 @@ type NavbarMenuPillProps = {
 const EXPO_OUT = [0.19, 1, 0.22, 1] as const;
 
 const NavbarMenuPill = ({
-  brand = "Ostra",
+  brand = "Experiential",
   logoSrc,
   mark,
   navItems = [
@@ -29,7 +29,7 @@ const NavbarMenuPill = ({
     { name: "Pricing", href: "#pricing" },
     { name: "Contact", href: "#contact" },
   ],
-  contact = { text: "hello@ostra.studio", href: "mailto:hello@ostra.studio" },
+  contact = { text: "Contact", href: "#contact" },
   menuText = "Menu",
   closeText = "Close",
 }: NavbarMenuPillProps) => {
