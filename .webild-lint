@@ -1,0 +1,10 @@
+src/components/Layout.tsx
+src/components/sections/contact/ContactUnderlineForm.tsx
+src/components/sections/faq/FaqHairlineIndex.tsx
+src/components/sections/features/ProcessBentoPanels.tsx
+src/components/sections/footer/FooterWordmarkLanding.tsx
+src/components/sections/gallery/GalleryWordPanels.tsx
+src/components/sections/hero/HeroShapeSplit.tsx
+src/components/sections/pricing/PricingScopeColumns.tsx
+src/components/sections/testimonial/TestimonialPortraitQuote.tsx
+src/pages/HomePage.tsx
