@@ -74,7 +74,7 @@ export default function HomePage() {
         <ShapeMaskZoom
           shape="star4"
           variant="short"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100668-bdu1odyv.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100668-bdu1odyv.jpg?_wi=1"
           imageAlt="Dainik Bhaskar Mega Property Expo Virtual Tour"
           marqueeText="BIG IDEAS, BUILT TO BE WALKED INTO"
         />
@@ -89,7 +89,7 @@ export default function HomePage() {
               title: "Bhaskar",
               category: "Virtual Expo Tour",
               description: "Virtual expo tour with 360° walk, missed call text link, avatar, and AI assistant at every stall.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100668-bdu1odyv.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1797575100668-bdu1odyv.jpg?_wi=2",
               imageAlt: "Bhaskar"
             },
             {
